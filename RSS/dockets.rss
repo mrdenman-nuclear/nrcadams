@@ -5,12 +5,33 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 28 Nov 2026 04:32:53 GMT</pubDate>
-		<lastBuildDate>Sat, 28 Nov 2026 04:32:53 GMT</lastBuildDate>
+		<pubDate>Wed, 02 Dec 2026 12:18:45 GMT</pubDate>
+		<lastBuildDate>Wed, 02 Dec 2026 12:18:45 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Submittal of Comprehensive Vibration Assessment Program Topical Report, NAT-16856, Rev. 2</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26294A074</link>
+			<description>Legal-Affidavit, Letter, Topical Report</description>
+			<author>TerraPower, LLC</author>
+			<pubDate>2026-11-30 18:35:00</pubDate>
+		</item>
+		<item>
+			<title>Long Mott Energy, LLC, Long Mott Generating Station - Construction Permit</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26301A133</link>
+			<description>License-Construction Permit (CP)(New/Extension/Amendment) DKT 50</description>
+			<author>NRC/OAR/DDLP/DARL/ARLB5</author>
+			<pubDate>2026-11-30 14:35:00</pubDate>
+		</item>
+		<item>
+			<title>Long Mott Energy, LLC - Issuance of Construction Permit for Long Mott Generating Station - Cover Letter</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26301A134</link>
+			<description>Letter</description>
+			<author>NRC/OAR/DDLP/DARL/ARLB5</author>
+			<pubDate>2026-11-30 14:31:00</pubDate>
+		</item>
 		<item>
 			<title>Holtec Str Mod LTR Schedule Revision Email 112326</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A310</link>
@@ -26,13 +47,6 @@
 			<pubDate>2026-11-27 12:18:00</pubDate>
 		</item>
 		<item>
-			<title>Enclosure 1: Affidavit and Request for Withholding</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A119</link>
-			<description>Legal-Affidavit</description>
-			<author>Oklo Inc</author>
-			<pubDate>2026-11-27 12:17:00</pubDate>
-		</item>
-		<item>
 			<title>Oklo Inc., Submittal of  "Aurora Fleet Operator Licensing Framework" Topical Report, Revision 2</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A118</link>
 			<description>Letter</description>
@@ -43,6 +57,13 @@
 			<title>Enclosure 3: "Aurora Fleet Operator Licensing Framework Revision 2" Topical Report (Non-Proprietary)</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A121</link>
 			<description>Topical Report</description>
+			<author>Oklo Inc</author>
+			<pubDate>2026-11-27 12:17:00</pubDate>
+		</item>
+		<item>
+			<title>Enclosure 1: Affidavit and Request for Withholding</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A119</link>
+			<description>Legal-Affidavit</description>
 			<author>Oklo Inc</author>
 			<pubDate>2026-11-27 12:17:00</pubDate>
 		</item>
@@ -199,27 +220,6 @@
 			<description>Audit Report, Request for Additional Information (RAI)</description>
 			<author>Univ of Illinois - Urbana - Champaign</author>
 			<pubDate>2026-11-18 12:17:00</pubDate>
-		</item>
-		<item>
-			<title>University of Illinois Urbana-Champaign - Transmittal of General Audit Question for PSAR Section 1.1</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26320A449</link>
-			<description>E-Mail</description>
-			<author>NRC/OAR/DDLP/DARL/ARLB4</author>
-			<pubDate>2026-11-18 12:17:00</pubDate>
-		</item>
-		<item>
-			<title>X-energy Human Factors Engineering Topical Report Pre-Submittal Meeting 12/03/2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26321A497</link>
-			<description>Meeting Notice, Meeting Agenda</description>
-			<author>NRC</author>
-			<pubDate>2026-11-17 20:26:00</pubDate>
-		</item>
-		<item>
-			<title>Email to Holtec - Pre-Acceptance Regulatory Audit Plan for the Palisades SMR, LLC Pioneer Units 1 and 2 Construction Permit</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26321A449</link>
-			<description>E-Mail</description>
-			<author>NRC/OAR/DDLP/DARL/ARLB2</author>
-			<pubDate>2026-11-17 20:26:00</pubDate>
 		</item>
 	</channel>
 </rss>

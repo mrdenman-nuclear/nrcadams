@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 28 Nov 2026 04:33:00 GMT</pubDate>
-		<lastBuildDate>Sat, 28 Nov 2026 04:33:00 GMT</lastBuildDate>
+		<pubDate>Wed, 02 Dec 2026 12:18:52 GMT</pubDate>
+		<lastBuildDate>Wed, 02 Dec 2026 12:18:52 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Final Operating Test</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML24312A195</link>
+			<description>License-Operator, Part 55 Examination Related Material</description>
+			<author>Vistra Operations Company, LLC</author>
+			<pubDate>2026-12-01 12:20:00</pubDate>
+		</item>
 		<item>
 			<title>670839 Cover Letter for Acuren Inspection, Inc. to License No. 22-27593-01</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26324A228</link>
@@ -38,27 +45,6 @@
 			<description>E-Mail, Letter, Licensee Response to Notice of Violation</description>
 			<author>Acuren Inspection, Inc</author>
 			<pubDate>2026-11-19 12:02:00</pubDate>
-		</item>
-		<item>
-			<title>NRC093 - Level III Cultural Resources Evaluation Addendum 2 Vol. I Cover-45</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26320A603</link>
-			<description>Legal-Pre-Filed Exhibits</description>
-			<author>NRC/OGC</author>
-			<pubDate>2026-11-17 17:03:00</pubDate>
-		</item>
-		<item>
-			<title>NRC070 - Dewey-Burdock Level III Cultural Resources Evaluation Vol. I 1.2-4.18</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26320A575</link>
-			<description>Legal-Pre-Filed Exhibits</description>
-			<author>NRC/OGC</author>
-			<pubDate>2026-11-17 16:04:00</pubDate>
-		</item>
-		<item>
-			<title>10/28/2026 Summary Of Advanced Reactor Oversight Process Public Workshop # 1</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26310A063</link>
-			<description>Meeting Summary, Memoranda</description>
-			<author>NRC/CNRI/DDII/DOCP/RAB</author>
-			<pubDate>2026-11-17 13:08:00</pubDate>
 		</item>
 	</channel>
 </rss>

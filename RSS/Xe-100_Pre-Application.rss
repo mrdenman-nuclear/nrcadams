@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 28 Nov 2026 04:32:52 GMT</pubDate>
-		<lastBuildDate>Sat, 28 Nov 2026 04:32:52 GMT</lastBuildDate>
+		<pubDate>Wed, 02 Dec 2026 12:18:45 GMT</pubDate>
+		<lastBuildDate>Wed, 02 Dec 2026 12:18:45 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -24,13 +24,6 @@
 			<description>Letter</description>
 			<author>X-Energy, LLC</author>
 			<pubDate>2026-11-25 12:16:00</pubDate>
-		</item>
-		<item>
-			<title>X-energy Human Factors Engineering Topical Report Pre-Submittal Meeting 12/03/2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26321A497</link>
-			<description>Meeting Notice, Meeting Agenda</description>
-			<author>NRC</author>
-			<pubDate>2026-11-17 20:26:00</pubDate>
 		</item>
 	</channel>
 </rss>

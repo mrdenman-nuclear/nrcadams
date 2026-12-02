@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 28 Nov 2026 04:33:00 GMT</pubDate>
-		<lastBuildDate>Sat, 28 Nov 2026 04:33:00 GMT</lastBuildDate>
+		<pubDate>Wed, 02 Dec 2026 12:18:52 GMT</pubDate>
+		<lastBuildDate>Wed, 02 Dec 2026 12:18:52 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Email - Regulatory Audit Plan for the TerraPower "Type 1A Addendum to Natrium Topical Report: Fuel and Control Assembly," Revision 0</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A436</link>
+			<description>E-Mail</description>
+			<author>NRC/OAR/DDLP/DARL/ARLB1</author>
+			<pubDate>2026-11-30 12:18:00</pubDate>
+		</item>
 		<item>
 			<title>Terra Innovatum Request For Withholding Information From Public Disclosure Related To Submittal Of Regulatory Engagement Plan Revision 5</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A002</link>
@@ -59,27 +66,6 @@
 			<description>Rulemaking-Comment</description>
 			<author>- No Known Affiliation</author>
 			<pubDate>2026-11-18 12:17:00</pubDate>
-		</item>
-		<item>
-			<title>10/28/2026 Summary Of Advanced Reactor Oversight Process Public Workshop # 1</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26310A063</link>
-			<description>Meeting Summary, Memoranda</description>
-			<author>NRC/CNRI/DDII/DOCP/RAB</author>
-			<pubDate>2026-11-17 13:08:00</pubDate>
-		</item>
-		<item>
-			<title>10/20/20206 Summary of Observation Pre-Submittal Meeting held with Southern Nuclear Operating Company, Inc., Regarding a Proposed LAR Regarding Deletion of Technical Specification 3.3.12, for Vogtle Electric Generating Plant, Units 3 and 4</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26306A008</link>
-			<description>Meeting Summary</description>
-			<author>NRC/NRR/DDLP/DLP1/ORLB2</author>
-			<pubDate>2026-11-16 12:31:00</pubDate>
-		</item>
-		<item>
-			<title>10/20/20206 Summary of Observation Pre-Submittal Meeting held with Southern Nuclear Operating Company, Inc., Regarding a Proposed LAR Regarding Deletion of Technical Specification 3.3.12, for Vogtle Electric Generating Plant, Units 3 and 4</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26306A008</link>
-			<description>Meeting Summary</description>
-			<author>NRC/NRR/DDLP/DLP1/ORLB2</author>
-			<pubDate>2026-11-16 12:31:00</pubDate>
 		</item>
 	</channel>
 </rss>
