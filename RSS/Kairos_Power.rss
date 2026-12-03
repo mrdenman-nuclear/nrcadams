@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Wed, 02 Dec 2026 12:18:52 GMT</pubDate>
-		<lastBuildDate>Wed, 02 Dec 2026 12:18:52 GMT</lastBuildDate>
+		<pubDate>Thu, 03 Dec 2026 16:17:46 GMT</pubDate>
+		<lastBuildDate>Thu, 03 Dec 2026 16:17:46 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>License to Launch Workshop 3 - Defining the Limit: MHA vs MCA in Modern Siting and Safety Analyses</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26336A126</link>
+			<description>Meeting Agenda, Meeting Briefing Package/Handouts, Slides and Viewgraphs</description>
+			<author>Idaho National Lab, Kairos Power, LLC, NRC/OAR/DDES/DARE/AREB1, NRC/OAR/DDLP/DARP/ARPB</author>
+			<pubDate>2026-12-02 17:04:00</pubDate>
+		</item>
 		<item>
 			<title>License to Launch Workshop #3 - Defining the Limit: MCA vs. MHA in Modern Siting and Safety Analyses 12/02/2026</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26329A155</link>
@@ -59,13 +66,6 @@
 			<description>Environmental Analysis Statement, Draft</description>
 			<author>NRC/NMSS/DDFSTE/DSFST/ERMB</author>
 			<pubDate>2026-11-20 14:42:00</pubDate>
-		</item>
-		<item>
-			<title>Comments on Regulatory Enhancements for Reactor Licensing, Decommissioning, and Operational Oversight</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26320A395</link>
-			<description>Rulemaking-Comment</description>
-			<author>- No Known Affiliation</author>
-			<pubDate>2026-11-18 12:17:00</pubDate>
 		</item>
 	</channel>
 </rss>
