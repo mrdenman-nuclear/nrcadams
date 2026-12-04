@@ -5,11 +5,25 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 04 Dec 2026 09:08:51 GMT</pubDate>
-		<lastBuildDate>Fri, 04 Dec 2026 09:08:51 GMT</lastBuildDate>
+		<pubDate>Fri, 04 Dec 2026 21:52:05 GMT</pubDate>
+		<lastBuildDate>Fri, 04 Dec 2026 21:52:05 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-</channel>
+		<item>
+			<title>Examination Report Letter No. 50-288/OL-27-01, Reed College</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26258A242</link>
+			<description>License-Operator Examination Report (Non-Power Reactors Only), License-Operator, Part 55 Examination Related Material</description>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-04 12:10:00</pubDate>
+		</item>
+		<item>
+			<title>Examination Results Letter No. 50-288/OL-27-01, Reed College</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26258A243</link>
+			<description>License-Operator, Part 55 Examination Related Material</description>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-04 12:10:00</pubDate>
+		</item>
+	</channel>
 </rss>
