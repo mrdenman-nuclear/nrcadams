@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 03 Dec 2026 16:17:46 GMT</pubDate>
-		<lastBuildDate>Thu, 03 Dec 2026 16:17:46 GMT</lastBuildDate>
+		<pubDate>Fri, 04 Dec 2026 09:08:57 GMT</pubDate>
+		<lastBuildDate>Fri, 04 Dec 2026 09:08:57 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -52,13 +52,6 @@
 			<description>Environmental Report, Legal-Affidavit</description>
 			<author>Duke Energy Progress, LLC, GE Vernova Hitachi Nuclear Energy Americas, LLC (GVHA)</author>
 			<pubDate>2026-11-20 15:19:00</pubDate>
-		</item>
-		<item>
-			<title>641246 Response to NOV and NRC Acknowledgment for Acuren Inspection, Inc. to License No. 22-27593-01</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26316A182</link>
-			<description>E-Mail, Letter, Licensee Response to Notice of Violation</description>
-			<author>Acuren Inspection, Inc</author>
-			<pubDate>2026-11-19 12:02:00</pubDate>
 		</item>
 	</channel>
 </rss>

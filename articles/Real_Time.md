@@ -1,7 +1,7 @@
 # Last Week in Dockets
 
 This page is updated Monday through Friday, hourly between 9AM ET and 5
-PM ET. The last update was at 2026-12-03 11:17:51.548029 ET.
+PM ET. The last update was at 2026-12-04 04:09:03.6527 ET.
 
 ``` r
 

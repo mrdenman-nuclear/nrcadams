@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 03 Dec 2026 16:17:39 GMT</pubDate>
-		<lastBuildDate>Thu, 03 Dec 2026 16:17:39 GMT</lastBuildDate>
+		<pubDate>Fri, 04 Dec 2026 09:08:50 GMT</pubDate>
+		<lastBuildDate>Fri, 04 Dec 2026 09:08:50 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -17,13 +17,6 @@
 			<description>Letter, Status Report</description>
 			<author>Triso-X, LLC</author>
 			<pubDate>2026-12-02 15:05:00</pubDate>
-		</item>
-		<item>
-			<title>Federal Register Notice-Confirmatory Order TRISO-X (EAF-RII-2026-0052)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26308A124</link>
-			<description>Federal Register Notice</description>
-			<author>NRC/NMSS/DDCNMI/DFMP/PSB</author>
-			<pubDate>2026-11-19 15:27:00</pubDate>
 		</item>
 	</channel>
 </rss>

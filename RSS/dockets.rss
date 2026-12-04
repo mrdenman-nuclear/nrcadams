@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 03 Dec 2026 16:17:40 GMT</pubDate>
-		<lastBuildDate>Thu, 03 Dec 2026 16:17:40 GMT</lastBuildDate>
+		<pubDate>Fri, 04 Dec 2026 09:08:51 GMT</pubDate>
+		<lastBuildDate>Fri, 04 Dec 2026 09:08:51 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -199,27 +199,6 @@
 			<description>E-Mail, Proprietary Information Review</description>
 			<author>NRC/OAR/DDLP/DARL/ARLB2</author>
 			<pubDate>2026-11-20 12:11:00</pubDate>
-		</item>
-		<item>
-			<title>Environmental Assessment and Finding of No Significant Impact for the Construction Permit and Environmental Review Exemptions for the Long Mott Generating Station</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26112A016</link>
-			<description>Environmental Assessment</description>
-			<author>NRC/NMSS</author>
-			<pubDate>2026-11-19 20:16:00</pubDate>
-		</item>
-		<item>
-			<title>Environmental Protection Plan for the Long Mott Generating Station Construction Permit</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26302A310</link>
-			<description>Environmental Protection Plan</description>
-			<author>NRC/OAR/DDLP/DARP/ARERB</author>
-			<pubDate>2026-11-19 16:22:00</pubDate>
-		</item>
-		<item>
-			<title>Federal Register Notice-Confirmatory Order TRISO-X (EAF-RII-2026-0052)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26308A124</link>
-			<description>Federal Register Notice</description>
-			<author>NRC/NMSS/DDCNMI/DFMP/PSB</author>
-			<pubDate>2026-11-19 15:27:00</pubDate>
 		</item>
 	</channel>
 </rss>
