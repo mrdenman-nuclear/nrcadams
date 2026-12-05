@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 04 Dec 2026 21:52:13 GMT</pubDate>
-		<lastBuildDate>Fri, 04 Dec 2026 21:52:13 GMT</lastBuildDate>
+		<pubDate>Sat, 05 Dec 2026 03:26:09 GMT</pubDate>
+		<lastBuildDate>Sat, 05 Dec 2026 03:26:09 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -213,13 +213,6 @@
 			<description>Letter, License-Application for Facility Operating License (Amend/Renewal) DKT 50</description>
 			<author>Duke Energy Progress, LLC</author>
 			<pubDate>2026-11-30 12:18:00</pubDate>
-		</item>
-		<item>
-			<title>Vogtle Electric Generating Plant Units 1 and 2, Submittal of Presentation Materials in Support of Technical Exchange Meeting Regarding a Proposed License Amendment Request for Fuel Transition (Non-Proprietary)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26322A600</link>
-			<description>Letter, Meeting Agenda, Meeting Briefing Package/Handouts, Slides and Viewgraphs</description>
-			<author>Southern Nuclear Operating Co, Inc</author>
-			<pubDate>2026-11-27 12:17:00</pubDate>
 		</item>
 	</channel>
 </rss>
