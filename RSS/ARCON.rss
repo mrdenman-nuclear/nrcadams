@@ -5,18 +5,25 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 05 Dec 2026 03:26:09 GMT</pubDate>
-		<lastBuildDate>Sat, 05 Dec 2026 03:26:09 GMT</lastBuildDate>
+		<pubDate>Wed, 09 Dec 2026 00:35:08 GMT</pubDate>
+		<lastBuildDate>Wed, 09 Dec 2026 00:35:08 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
 		<item>
-			<title>Enclosure 3 - GLE-PLEF License Application SER (Public)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26244A186</link>
-			<description>Safety Evaluation Report</description>
-			<author>NRC/NMSS/DDFSTE/DFC, NRC/NMSS/DDFSTE/DFC/FLB1, NRC/RES/DTT/NRANB</author>
-			<pubDate>2026-11-30 18:35:00</pubDate>
+			<title>Enclosure 2: Supplemental Information to Support the Maximum Hypothetical Accident Analysis in Support of an Early Site Permit Application for the Duke Energy Belews Creek, NC Site</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26099A321</link>
+			<description>Site Safety Analysis Report (SSAR)</description>
+			<author>Duke Energy Carolinas, LLC</author>
+			<pubDate>2026-12-07 19:09:00</pubDate>
+		</item>
+		<item>
+			<title>Enclosure 2: Supplemental Information to Support the Maximum Hypothetical Accident Analysis in Support of an Early Site Permit Application for the Duke Energy Belews Creek, NC Site</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26099A321</link>
+			<description>Site Safety Analysis Report (SSAR)</description>
+			<author>Duke Energy Carolinas, LLC</author>
+			<pubDate>2026-12-07 19:09:00</pubDate>
 		</item>
 	</channel>
 </rss>

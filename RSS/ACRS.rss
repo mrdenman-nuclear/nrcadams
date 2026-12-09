@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 05 Dec 2026 03:26:02 GMT</pubDate>
-		<lastBuildDate>Sat, 05 Dec 2026 03:26:02 GMT</lastBuildDate>
+		<pubDate>Wed, 09 Dec 2026 00:35:03 GMT</pubDate>
+		<lastBuildDate>Wed, 09 Dec 2026 00:35:03 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Summary Report and Certified Minutes - 739th Meeting of The Advisory Committee on Reactor Safeguards, October  6 Through 9, 2026</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26313A363</link>
+			<description>ACRS Summary Report</description>
+			<author>NRC/ACRS</author>
+			<pubDate>2026-12-08 20:34:00</pubDate>
+		</item>
 		<item>
 			<title>Slides - NRC Review of BWRX-300 Safety Strategy Topical Report - December 3, 2026</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26336A367</link>
@@ -38,20 +45,6 @@
 			<description>Memoranda</description>
 			<author>NRC/ACRS</author>
 			<pubDate>2026-11-10 20:10:00</pubDate>
-		</item>
-		<item>
-			<title>Transcript of the Advisory Committee on Reactor Safeguards 739th Full Committee Meeting, October 6, 2026 Pages 1-58 (Open)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26309A165</link>
-			<description>Meeting Transcript</description>
-			<author>NRC/ACRS</author>
-			<pubDate>2026-11-05 18:36:00</pubDate>
-		</item>
-		<item>
-			<title>Transcript of the Advisory Committee on Reactor Safeguards 739th Full Committee Meeting, October 7, 2026 Pages 1-40 (Open)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26309A166</link>
-			<description>Meeting Transcript</description>
-			<author>NRC/ACRS</author>
-			<pubDate>2026-11-05 18:36:00</pubDate>
 		</item>
 	</channel>
 </rss>

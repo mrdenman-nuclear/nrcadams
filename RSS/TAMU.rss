@@ -5,18 +5,25 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 05 Dec 2026 03:26:08 GMT</pubDate>
-		<lastBuildDate>Sat, 05 Dec 2026 03:26:08 GMT</lastBuildDate>
+		<pubDate>Wed, 09 Dec 2026 00:35:07 GMT</pubDate>
+		<lastBuildDate>Wed, 09 Dec 2026 00:35:07 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
 		<item>
-			<title>Texas Engineering Experiment Station/Texas A&M University System - U.S. Nuclear Regulatory Commission Safety Inspection Report No. 05000128/2026202</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26316A424</link>
+			<title>Texas Engineering Experiment Station/Texas A&M University System - U.S. Nuclear Regulatory Commission Security Inspection Report Nos. 05000128/2026410 And 05000059/2026410</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26320A104</link>
 			<description>Inspection Report, Letter</description>
-			<author>NRC/NRR/DDLP/DLP2/ORTRB</author>
-			<pubDate>2026-11-24 12:14:00</pubDate>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-07 12:32:00</pubDate>
+		</item>
+		<item>
+			<title>Texas Engineering Experiment Station/Texas A&M University System - U.S. Nuclear Regulatory Commission Security Inspection Report Nos. 05000128/2026410 And 05000059/2026410</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26320A104</link>
+			<description>Inspection Report, Letter</description>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-07 12:32:00</pubDate>
 		</item>
 	</channel>
 </rss>

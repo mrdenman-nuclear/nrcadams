@@ -5,11 +5,18 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 05 Dec 2026 03:25:59 GMT</pubDate>
-		<lastBuildDate>Sat, 05 Dec 2026 03:25:59 GMT</lastBuildDate>
+		<pubDate>Wed, 09 Dec 2026 00:35:02 GMT</pubDate>
+		<lastBuildDate>Wed, 09 Dec 2026 00:35:02 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-</channel>
+		<item>
+			<title>Response to TerraPower for the Review and Evaluation of the USO Operation License Application and Associated Topical Reports</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26306A047</link>
+			<description>Letter</description>
+			<author>NRC/OCFO</author>
+			<pubDate>2026-12-08 12:20:00</pubDate>
+		</item>
+	</channel>
 </rss>
