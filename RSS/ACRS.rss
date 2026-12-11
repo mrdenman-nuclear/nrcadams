@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 10 Dec 2026 04:57:08 GMT</pubDate>
-		<lastBuildDate>Thu, 10 Dec 2026 04:57:08 GMT</lastBuildDate>
+		<pubDate>Fri, 11 Dec 2026 07:04:43 GMT</pubDate>
+		<lastBuildDate>Fri, 11 Dec 2026 07:04:43 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Transcript of the Advisory Committee on Reactor Safeguards 741st Full Committee Meeting, December 3, 2026 Pages 1-101 (Open)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A032</link>
+			<description>Meeting Transcript, Slides and Viewgraphs</description>
+			<author>NRC/ACRS</author>
+			<pubDate>2026-12-10 14:03:00</pubDate>
+		</item>
 		<item>
 			<title>Transcript of the Advisory Committee on Reactor Safeguards 740th Full Committee Meeting, November 4, 2026 Pages 1-8 (Open)</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26343A025</link>
@@ -19,9 +26,9 @@
 			<pubDate>2026-12-09 13:18:00</pubDate>
 		</item>
 		<item>
-			<title>Summary Report and Certified Minutes - 739th Meeting of The Advisory Committee on Reactor Safeguards, October  6 Through 9, 2026</title>
+			<title>LTR-26-0281 Gregory Halnon, Chairman, NRC/ACRS, Letter re: Summary Report and Certified Minutes for 739th Meeting of The Advisory Committee on Reactor Safeguards, October 6 Through 9, 2026</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26313A363</link>
-			<description>ACRS Summary Report</description>
+			<description>- No Document Type Applies</description>
 			<author>NRC/ACRS</author>
 			<pubDate>2026-12-08 20:34:00</pubDate>
 		</item>
@@ -45,13 +52,6 @@
 			<description>Meeting Agenda</description>
 			<author>NRC/ACRS</author>
 			<pubDate>2026-11-19 16:30:00</pubDate>
-		</item>
-		<item>
-			<title>November 2026 Advisory Committee on Reactor Safeguards (ACRS) Full Committee Meeting - Topical Report and Official Agency Notices</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26314A318</link>
-			<description>Memoranda</description>
-			<author>NRC/ACRS</author>
-			<pubDate>2026-11-10 20:10:00</pubDate>
 		</item>
 	</channel>
 </rss>
