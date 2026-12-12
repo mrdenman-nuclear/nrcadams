@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 11 Dec 2026 07:04:49 GMT</pubDate>
-		<lastBuildDate>Fri, 11 Dec 2026 07:04:49 GMT</lastBuildDate>
+		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -38,13 +38,6 @@
 			<description>License-Operator, Part 55 Examination Related Material</description>
 			<author>Vistra Operations Company, LLC</author>
 			<pubDate>2026-12-01 12:20:00</pubDate>
-		</item>
-		<item>
-			<title>670839 Cover Letter for Acuren Inspection, Inc. to License No. 22-27593-01</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26324A228</link>
-			<description>Letter</description>
-			<author>NRC/NMSS/DDCNMI/DFMP/ILB2</author>
-			<pubDate>2026-11-27 12:18:00</pubDate>
 		</item>
 	</channel>
 </rss>

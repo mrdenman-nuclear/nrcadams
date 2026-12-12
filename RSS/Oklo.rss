@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 11 Dec 2026 07:04:49 GMT</pubDate>
-		<lastBuildDate>Fri, 11 Dec 2026 07:04:49 GMT</lastBuildDate>
+		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>December 2026 Advisory Committee on Reactor Safeguards (ACRS) Full Committee Meeting - Topical Report and Official Agency Notices</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A354</link>
+			<description>Memoranda</description>
+			<author>NRC/ACRS</author>
+			<pubDate>2026-12-11 14:07:00</pubDate>
+		</item>
 		<item>
 			<title>Withholding Determination - Oklo Inc. Topical Report AUR-REG-TR-004, "Aurora Fuel Qualification Report," Revision 0 (L-2026-TOP-0056)</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26335A181</link>
@@ -59,13 +66,6 @@
 			<description></description>
 			<author></author>
 			<pubDate>2026-12-02 14:14:00</pubDate>
-		</item>
-		<item>
-			<title>Oklo Inc., Submittal of  "Aurora Fleet Operator Licensing Framework" Topical Report, Revision 2</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A117</link>
-			<description></description>
-			<author></author>
-			<pubDate>2026-11-27 12:17:00</pubDate>
 		</item>
 	</channel>
 </rss>

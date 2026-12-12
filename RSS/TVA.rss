@@ -5,12 +5,26 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 11 Dec 2026 07:04:49 GMT</pubDate>
-		<lastBuildDate>Fri, 11 Dec 2026 07:04:49 GMT</lastBuildDate>
+		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Sequoyah Nuclear Plant, Unit 1 - Proposed Alternative to the Requirements of ASME Operation and Maintenance Code (EPID L-2026-LLR-0105)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26335A266</link>
+			<description>Code Relief or Alternative, Letter, Safety Evaluation</description>
+			<author>NRC/NRR/DDLP/DLP1/ORLB4</author>
+			<pubDate>2026-12-11 12:19:00</pubDate>
+		</item>
+		<item>
+			<title>LER 2026-005-00 for Browns Ferry Nuclear Plant, Unit 1, Gross Primary Containment Isolation Valve Leakage Results in Degraded Condition of Primary Containment</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26337A358</link>
+			<description>Letter, Licensee Event Report (LER)</description>
+			<author>Tennessee Valley Authority</author>
+			<pubDate>2026-12-11 12:07:00</pubDate>
+		</item>
 		<item>
 			<title>Transcript of the Advisory Committee on Reactor Safeguards 741st Full Committee Meeting, December 3, 2026 Pages 1-101 (Open)</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A032</link>
@@ -150,13 +164,6 @@
 			<description>Status Report</description>
 			<author>NRC/Chairman</author>
 			<pubDate>2026-11-30 12:18:00</pubDate>
-		</item>
-		<item>
-			<title>Holtec Palisade, One-Time Request Exemption from Requirements of 10 CFR 26.205(d)(3) AND 10 CFR 26.205 (d)(7)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26322A187</link>
-			<description>Environmental Assessment, Exemption from NRC Requirements, Letter, Request for Code Relief or Alternative</description>
-			<author>Entergy Nuclear Operations, Inc, Holtec Palisades, LLC</author>
-			<pubDate>2026-11-27 12:17:00</pubDate>
 		</item>
 	</channel>
 </rss>

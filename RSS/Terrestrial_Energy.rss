@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 11 Dec 2026 07:04:49 GMT</pubDate>
-		<lastBuildDate>Fri, 11 Dec 2026 07:04:49 GMT</lastBuildDate>
+		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -178,20 +178,6 @@
 			<description>License-Construction Permit (CP)(New/Extension/Amendment) DKT 50</description>
 			<author>NRC/OAR/DDLP/DARL/ARLB5</author>
 			<pubDate>2026-11-30 14:35:00</pubDate>
-		</item>
-		<item>
-			<title>Docketing Statement - Miami Waterkeeper v NRC DC Cir 26-1105</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26198A299</link>
-			<description>Legal-Correspondence</description>
-			<author>Miami Waterkeeper, Stetson University, College of Law</author>
-			<pubDate>2026-11-27 18:36:00</pubDate>
-		</item>
-		<item>
-			<title>Docketing Statement - Miami Waterkeeper v NRC DC Cir 26-1105</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26198A299</link>
-			<description>Legal-Correspondence</description>
-			<author>Miami Waterkeeper, Stetson University, College of Law</author>
-			<pubDate>2026-11-27 18:36:00</pubDate>
 		</item>
 	</channel>
 </rss>

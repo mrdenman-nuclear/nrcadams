@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 11 Dec 2026 07:04:50 GMT</pubDate>
-		<lastBuildDate>Fri, 11 Dec 2026 07:04:50 GMT</lastBuildDate>
+		<pubDate>Sat, 12 Dec 2026 06:58:22 GMT</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 06:58:22 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -52,13 +52,6 @@
 			<description>Site Safety Analysis Report (SSAR)</description>
 			<author>Duke Energy Carolinas, LLC</author>
 			<pubDate>2026-12-07 19:09:00</pubDate>
-		</item>
-		<item>
-			<title>2026/11/23 - Comment (9) E-mail regarding Fermi America Draft EIS</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A030</link>
-			<description>General FR Notice Comment Letter</description>
-			<author>Public Commenter</author>
-			<pubDate>2026-12-04 12:10:00</pubDate>
 		</item>
 	</channel>
 </rss>
