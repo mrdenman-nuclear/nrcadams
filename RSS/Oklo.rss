@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
-		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
+		<pubDate>Tue, 15 Dec 2026 11:14:15 GMT</pubDate>
+		<lastBuildDate>Tue, 15 Dec 2026 11:14:15 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -16,7 +16,14 @@
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A354</link>
 			<description>Memoranda</description>
 			<author>NRC/ACRS</author>
-			<pubDate>2026-12-11 14:07:00</pubDate>
+			<pubDate>2026-12-14 18:54:00</pubDate>
+		</item>
+		<item>
+			<title>Email Transmittal -  NRC's draft observations on Oklo's reprocessing facility draft chapters 3 and 6</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26341A305</link>
+			<description>E-Mail</description>
+			<author>NRC/NMSS/DDFSTE/DFC/FLB1</author>
+			<pubDate>2026-12-14 12:10:00</pubDate>
 		</item>
 		<item>
 			<title>Withholding Determination - Oklo Inc. Topical Report AUR-REG-TR-004, "Aurora Fuel Qualification Report," Revision 0 (L-2026-TOP-0056)</title>

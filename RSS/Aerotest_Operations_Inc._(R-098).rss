@@ -5,11 +5,18 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 12 Dec 2026 06:58:17 GMT</pubDate>
-		<lastBuildDate>Sat, 12 Dec 2026 06:58:17 GMT</lastBuildDate>
+		<pubDate>Tue, 15 Dec 2026 11:14:11 GMT</pubDate>
+		<lastBuildDate>Tue, 15 Dec 2026 11:14:11 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-</channel>
+		<item>
+			<title>Aerotest Operations Inc., - Inspection Report 05000228/2026001 Disputed Cited Violations Upheld And Violation - Revised</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A048</link>
+			<description>Letter</description>
+			<author>NRC/NMSS/DDCNMI/DFMP/ILB3</author>
+			<pubDate>2026-12-14 12:10:00</pubDate>
+		</item>
+	</channel>
 </rss>

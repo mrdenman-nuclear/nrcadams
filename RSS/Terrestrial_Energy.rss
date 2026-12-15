@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
-		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
+		<pubDate>Tue, 15 Dec 2026 11:14:15 GMT</pubDate>
+		<lastBuildDate>Tue, 15 Dec 2026 11:14:15 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Enclosure: Orano Enrichment USA, LLC License - Application Response to NRC Request for Additional Information for Hydrology</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A382</link>
+			<description>Response to Request for Additional Information (RAI)</description>
+			<author>Orano Enrichment USA, LLC</author>
+			<pubDate>2026-12-14 19:12:00</pubDate>
+		</item>
 		<item>
 			<title>Comment (4) of Troy Astin on General Matter, Inc.; General Matter Paducah Enrichment Facility; Notice of Intent To Conduct Scoping Process and Prepare an Environmental Impact Statement</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26337A056</link>
@@ -164,20 +171,6 @@
 			<description>General FR Notice Comment Letter</description>
 			<author>- No Known Affiliation</author>
 			<pubDate>2026-12-02 12:27:00</pubDate>
-		</item>
-		<item>
-			<title>Crownpoint Uranium Project, NRC License SUA-1580 Renewal, McKinley County, New Mexico, Environmental Report, January 2025, Revised August 2026 & November 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A292</link>
-			<description>Environmental Report, Graphics incl Charts and Tables, Map</description>
-			<author>NuFuels, Inc</author>
-			<pubDate>2026-11-30 18:35:00</pubDate>
-		</item>
-		<item>
-			<title>Long Mott Energy, LLC, Long Mott Generating Station - Construction Permit</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26301A133</link>
-			<description>License-Construction Permit (CP)(New/Extension/Amendment) DKT 50</description>
-			<author>NRC/OAR/DDLP/DARL/ARLB5</author>
-			<pubDate>2026-11-30 14:35:00</pubDate>
 		</item>
 	</channel>
 </rss>

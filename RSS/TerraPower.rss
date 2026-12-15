@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 12 Dec 2026 06:58:21 GMT</pubDate>
-		<lastBuildDate>Sat, 12 Dec 2026 06:58:21 GMT</lastBuildDate>
+		<pubDate>Tue, 15 Dec 2026 11:14:15 GMT</pubDate>
+		<lastBuildDate>Tue, 15 Dec 2026 11:14:15 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -87,13 +87,6 @@
 			<description>General FR Notice Comment Letter</description>
 			<author>Public Commenter</author>
 			<pubDate>2026-12-04 12:10:00</pubDate>
-		</item>
-		<item>
-			<title>Email - Regulatory Audit Plan for the TerraPower "Type 1A Addendum to Natrium Topical Report: Fuel and Control Assembly," Revision 0</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26323A436</link>
-			<description>E-Mail</description>
-			<author>NRC/OAR/DDLP/DARL/ARLB1</author>
-			<pubDate>2026-11-30 12:18:00</pubDate>
 		</item>
 	</channel>
 </rss>

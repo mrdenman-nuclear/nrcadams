@@ -5,11 +5,25 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 12 Dec 2026 06:58:16 GMT</pubDate>
-		<lastBuildDate>Sat, 12 Dec 2026 06:58:16 GMT</lastBuildDate>
+		<pubDate>Tue, 15 Dec 2026 11:14:10 GMT</pubDate>
+		<lastBuildDate>Tue, 15 Dec 2026 11:14:10 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-</channel>
+		<item>
+			<title>Xe-100 Licensing White Paper Approach to Developing the Xe-100 Fire Protection Program</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A296</link>
+			<description>Technical Paper</description>
+			<author>X-Energy, LLC</author>
+			<pubDate>2026-12-14 19:12:00</pubDate>
+		</item>
+		<item>
+			<title>Submittal of X-Energy Xe-100 Licensing White Paper Approach to Developing the Xe-100 Fire Protection Program, Revision 1</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A295</link>
+			<description>Letter</description>
+			<author>X-Energy, LLC</author>
+			<pubDate>2026-12-14 19:12:00</pubDate>
+		</item>
+	</channel>
 </rss>
