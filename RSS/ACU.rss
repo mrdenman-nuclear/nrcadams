@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Tue, 15 Dec 2026 11:14:15 GMT</pubDate>
-		<lastBuildDate>Tue, 15 Dec 2026 11:14:15 GMT</lastBuildDate>
+		<pubDate>Wed, 16 Dec 2026 06:59:07 GMT</pubDate>
+		<lastBuildDate>Wed, 16 Dec 2026 06:59:07 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>LTR-19-0374 Matthew Wiener, Acting Chairman, Exec Dir, Administrative Conference of the United States (ACUS), Letter re: Recommendations Adopted by the ACUS at the 71st Plenary Session; Revised Model Rules for Implementation of the Equal Access to Justic</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML19266A437</link>
+			<description>Congressional Affairs Memorandum</description>
+			<author>Administrative Conference of the United States (ACUS)</author>
+			<pubDate>2026-12-15 12:44:00</pubDate>
+		</item>
 		<item>
 			<title>Enclosure 1: Non-Proprietary Version of the Material Control and Accounting (MC&A) (BLU-WP-000004)</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26329A228</link>
@@ -31,13 +38,6 @@
 			<description>Federal Register Notice</description>
 			<author>NRC/NMSS/FCSS</author>
 			<pubDate>2026-12-02 17:12:00</pubDate>
-		</item>
-		<item>
-			<title>Final Operating Test</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML24312A195</link>
-			<description>License-Operator, Part 55 Examination Related Material</description>
-			<author>Vistra Operations Company, LLC</author>
-			<pubDate>2026-12-01 12:20:00</pubDate>
 		</item>
 	</channel>
 </rss>

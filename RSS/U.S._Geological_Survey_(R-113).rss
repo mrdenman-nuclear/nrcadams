@@ -5,11 +5,18 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Tue, 15 Dec 2026 11:14:11 GMT</pubDate>
-		<lastBuildDate>Tue, 15 Dec 2026 11:14:11 GMT</lastBuildDate>
+		<pubDate>Wed, 16 Dec 2026 06:59:03 GMT</pubDate>
+		<lastBuildDate>Wed, 16 Dec 2026 06:59:03 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-</channel>
+		<item>
+			<title>U.S. Geological Survey - Safety Inspection Report No. 05000274-2026201 - Revision 1 (Public).</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26337A060</link>
+			<description>Inspection Report, Letter</description>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-15 12:12:00</pubDate>
+		</item>
+	</channel>
 </rss>
