@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Wed, 16 Dec 2026 22:06:40 GMT</pubDate>
-		<lastBuildDate>Wed, 16 Dec 2026 22:06:40 GMT</lastBuildDate>
+		<pubDate>Thu, 17 Dec 2026 02:15:12 GMT</pubDate>
+		<lastBuildDate>Thu, 17 Dec 2026 02:15:12 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -192,20 +192,6 @@
 			<description>Rulemaking-Comment</description>
 			<author>- No Known Affiliation</author>
 			<pubDate>2026-12-03 18:57:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 2: Full SAR, Revision 53</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26334A169</link>
-			<description>Report, Technical</description>
-			<author>Louisiana Energy Services, LLC, URENCO USA</author>
-			<pubDate>2026-12-02 14:14:00</pubDate>
-		</item>
-		<item>
-			<title>Watts Bar Nuclear Plant, Unit 2, Cycle 8 Core Operating Limits Report</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26327A005</link>
-			<description>Fuel Cycle Reload Report, Letter</description>
-			<author>Tennessee Valley Authority</author>
-			<pubDate>2026-12-02 12:26:00</pubDate>
 		</item>
 	</channel>
 </rss>
