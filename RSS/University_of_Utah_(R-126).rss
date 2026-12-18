@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 17 Dec 2026 22:43:36 GMT</pubDate>
-		<lastBuildDate>Thu, 17 Dec 2026 22:43:36 GMT</lastBuildDate>
+		<pubDate>Fri, 18 Dec 2026 01:59:11 GMT</pubDate>
+		<lastBuildDate>Fri, 18 Dec 2026 01:59:11 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -31,13 +31,6 @@
 			<description>Letter</description>
 			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
 			<pubDate>2026-12-04 20:26:00</pubDate>
-		</item>
-		<item>
-			<title>Email UUTR Extension Of Time To Respond To Apparent Violation-USNRC Inspection Report No. 05000407/2026201 EAF-NRR-2026-0073E</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26337A285</link>
-			<description>E-Mail</description>
-			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
-			<pubDate>2026-12-03 18:57:00</pubDate>
 		</item>
 	</channel>
 </rss>

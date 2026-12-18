@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 17 Dec 2026 22:43:40 GMT</pubDate>
-		<lastBuildDate>Thu, 17 Dec 2026 22:43:40 GMT</lastBuildDate>
+		<pubDate>Fri, 18 Dec 2026 01:59:14 GMT</pubDate>
+		<lastBuildDate>Fri, 18 Dec 2026 01:59:14 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -59,20 +59,6 @@
 			<description>Meeting Summary, Memoranda</description>
 			<author>NRC/OAR/DDLP/DARP/ARPB</author>
 			<pubDate>2026-12-04 12:10:00</pubDate>
-		</item>
-		<item>
-			<title>SECY-26-0139: Weekly Information Report Week Ending November 13, 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26335A179</link>
-			<description>Commission SECY Paper</description>
-			<author>NRC/EDO/AO</author>
-			<pubDate>2026-12-03 16:15:00</pubDate>
-		</item>
-		<item>
-			<title>Response to Public Comment to DG 1442, for Regulatory Guide 1.211, Rev 1, Qualification of Safety Related Cables and Field Splices for Production and Utilization Facilities</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26042A302</link>
-			<description>Report, Miscellaneous</description>
-			<author>NRC/NMSS/DDNMUDFR/GREAT/GPB</author>
-			<pubDate>2026-12-03 15:06:00</pubDate>
 		</item>
 	</channel>
 </rss>

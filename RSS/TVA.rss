@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 17 Dec 2026 22:43:40 GMT</pubDate>
-		<lastBuildDate>Thu, 17 Dec 2026 22:43:40 GMT</lastBuildDate>
+		<pubDate>Fri, 18 Dec 2026 01:59:14 GMT</pubDate>
+		<lastBuildDate>Fri, 18 Dec 2026 01:59:14 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -185,13 +185,6 @@
 			<description>E-Mail, Letter, Quality Assurance Program, Safety Evaluation Report, Topical Report</description>
 			<author>Japan Atomic Energy Agency (JAEA), Oarai Nuclear Engineering Institute</author>
 			<pubDate>2026-12-07 12:31:00</pubDate>
-		</item>
-		<item>
-			<title>Comments on the Proposed Rule - Exemptions from Materials Licensing</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26336A104</link>
-			<description>Rulemaking-Comment</description>
-			<author>- No Known Affiliation</author>
-			<pubDate>2026-12-03 18:57:00</pubDate>
 		</item>
 	</channel>
 </rss>
