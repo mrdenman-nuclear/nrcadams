@@ -5,12 +5,40 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 18 Dec 2026 01:59:17 GMT</pubDate>
-		<lastBuildDate>Fri, 18 Dec 2026 01:59:17 GMT</lastBuildDate>
+		<pubDate>Fri, 18 Dec 2026 18:39:33 GMT</pubDate>
+		<lastBuildDate>Fri, 18 Dec 2026 18:39:33 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>IMC 2600 Fuel Cycle Facility Operational Safety and Safeguards Inspection Program</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26271A043</link>
+			<description>Inspection Manual</description>
+			<author>NRC/NMSS/DDCNMI/DFMP/PSB</author>
+			<pubDate>2026-12-18 15:05:00</pubDate>
+		</item>
+		<item>
+			<title>Susquehanna Steam Electric Station, Units 1 and 2 - Issuance of Amendment Nos. 295 and 279 Re: Adoption of TSTF-596, Revision 2, Expand the Applicability of the Surveillance Frequency Control Program" (EPID L-2025-LLA-0126)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26334A348</link>
+			<description>Letter, License-Operating (New/Renewal/Amendments) DKT 50, Safety Evaluation, Technical Specifications</description>
+			<author>NRC/NRR/DDLP/DLP1/ORLB1</author>
+			<pubDate>2026-12-18 12:39:00</pubDate>
+		</item>
+		<item>
+			<title>Susquehanna Steam Electric Station, Units 1 and 2 - Issuance of Amendment Nos. 295 and 279 Re: Adoption of TSTF-596, Revision 2, Expand the Applicability of the Surveillance Frequency Control Program" (EPID L-2025-LLA-0126)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26334A348</link>
+			<description>Letter, License-Operating (New/Renewal/Amendments) DKT 50, Safety Evaluation, Technical Specifications</description>
+			<author>NRC/NRR/DDLP/DLP1/ORLB1</author>
+			<pubDate>2026-12-18 12:39:00</pubDate>
+		</item>
+		<item>
+			<title>Enclosure 1: BLU-WP-000007, Operator Training, Staffing Concept, and Human Factors Engineering Program (Non-Proprietary)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A406</link>
+			<description>Report, Technical</description>
+			<author>BlueCore Energy, Inc</author>
+			<pubDate>2026-12-18 12:39:00</pubDate>
+		</item>
 		<item>
 			<title>Diablo Canyon Units 1 and 2 - License Amendment Request 26-09 Revision to Technical Specification 3.7.9, "Ultimate Heat Sink," Required Actions</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26343A563</link>
@@ -192,34 +220,6 @@
 			<description>Commission SECY Paper</description>
 			<author>NRC/EDO/AO</author>
 			<pubDate>2026-12-04 19:05:00</pubDate>
-		</item>
-		<item>
-			<title>OEDO-25-00290 - 2.206 Petition - Palisades Restart - Closure Letter (EPID L-2025-CRS-0000)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26313A302</link>
-			<description>2.206 Acknowledgment Letter, Letter</description>
-			<author>NRC/OAR/DDES/DARS</author>
-			<pubDate>2026-12-04 15:07:00</pubDate>
-		</item>
-		<item>
-			<title>Point Beach Nuclear Plant, Units 1 and 2 - Supplement to L-2026-085, Revised 2025 Annual Monitoring Report</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A146</link>
-			<description>Environmental Monitoring Report, Letter</description>
-			<author>NextEra Energy Point Beach, LLC</author>
-			<pubDate>2026-12-04 13:06:00</pubDate>
-		</item>
-		<item>
-			<title>Point Beach Nuclear Plant, Units 1 and 2 - Supplement to L-2026-085, Revised 2025 Annual Monitoring Report</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A146</link>
-			<description>Environmental Monitoring Report, Letter</description>
-			<author>NextEra Energy Point Beach, LLC</author>
-			<pubDate>2026-12-04 13:06:00</pubDate>
-		</item>
-		<item>
-			<title>Point Beach Nuclear Plant, Units 1 and 2 - Supplement to L-2026-085, Revised 2025 Annual Monitoring Report</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26328A146</link>
-			<description>Environmental Monitoring Report, Letter</description>
-			<author>NextEra Energy Point Beach, LLC</author>
-			<pubDate>2026-12-04 13:06:00</pubDate>
 		</item>
 	</channel>
 </rss>
