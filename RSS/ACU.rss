@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 18 Dec 2026 18:39:31 GMT</pubDate>
-		<lastBuildDate>Fri, 18 Dec 2026 18:39:31 GMT</lastBuildDate>
+		<pubDate>Sat, 19 Dec 2026 01:57:47 GMT</pubDate>
+		<lastBuildDate>Sat, 19 Dec 2026 01:57:47 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -17,13 +17,6 @@
 			<description>Congressional Affairs Memorandum</description>
 			<author>Administrative Conference of the United States (ACUS)</author>
 			<pubDate>2026-12-15 12:44:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 1: Non-Proprietary Version of the Material Control and Accounting (MC&A) (BLU-WP-000004)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26329A228</link>
-			<description>Report, Technical</description>
-			<author>BlueCore Energy, Inc</author>
-			<pubDate>2026-12-04 12:10:00</pubDate>
 		</item>
 	</channel>
 </rss>

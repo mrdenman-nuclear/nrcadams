@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 18 Dec 2026 18:39:26 GMT</pubDate>
-		<lastBuildDate>Fri, 18 Dec 2026 18:39:26 GMT</lastBuildDate>
+		<pubDate>Sat, 19 Dec 2026 01:57:42 GMT</pubDate>
+		<lastBuildDate>Sat, 19 Dec 2026 01:57:42 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -45,27 +45,6 @@
 			<description>Topical Report Evaluation</description>
 			<author>NRC/OAR/DDLP/DARL/ARLB1</author>
 			<pubDate>2026-12-10 12:23:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 2: Performance-Based Licensing Methodology Slides (Public)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26329A212</link>
-			<description>Meeting Briefing Package/Handouts, Slides and Viewgraphs</description>
-			<author>Oklo Inc</author>
-			<pubDate>2026-12-04 12:10:00</pubDate>
-		</item>
-		<item>
-			<title>Oklo Inc. - Transmittal of Meeting Materials for the December 10, 2026, Meeting Regarding Performance-Based Licensing Methodology</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26329A210</link>
-			<description>Letter</description>
-			<author>Oklo Inc</author>
-			<pubDate>2026-12-04 12:10:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 3: Affidavit and Request for Withholding</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26329A213</link>
-			<description>Legal-Affidavit</description>
-			<author>Oklo Inc</author>
-			<pubDate>2026-12-04 12:10:00</pubDate>
 		</item>
 	</channel>
 </rss>

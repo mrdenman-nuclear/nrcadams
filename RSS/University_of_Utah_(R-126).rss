@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 18 Dec 2026 18:39:27 GMT</pubDate>
-		<lastBuildDate>Fri, 18 Dec 2026 18:39:27 GMT</lastBuildDate>
+		<pubDate>Sat, 19 Dec 2026 01:57:43 GMT</pubDate>
+		<lastBuildDate>Sat, 19 Dec 2026 01:57:43 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -24,13 +24,6 @@
 			<description>License-Operator Examination Report (Non-Power Reactors Only)</description>
 			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
 			<pubDate>2026-12-17 12:16:00</pubDate>
-		</item>
-		<item>
-			<title>University of Utah Triga Nuclear Reactor Extension of Time to Respond to Apparent Violations/U.S. Nuclear Regulatory Commission Inspection Report No. 05000407/2026201 EAF-NRR-2026-0073</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26335A320</link>
-			<description>Letter</description>
-			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
-			<pubDate>2026-12-04 20:26:00</pubDate>
 		</item>
 	</channel>
 </rss>
