@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Sat, 19 Dec 2026 01:57:44 GMT</pubDate>
-		<lastBuildDate>Sat, 19 Dec 2026 01:57:44 GMT</lastBuildDate>
+		<pubDate>Mon, 21 Dec 2026 22:00:57 GMT</pubDate>
+		<lastBuildDate>Mon, 21 Dec 2026 22:00:57 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -66,20 +66,6 @@
 			<description>Slides and Viewgraphs</description>
 			<author>NRC/OAR, NRC/ACRS</author>
 			<pubDate>2026-12-03 12:37:00</pubDate>
-		</item>
-		<item>
-			<title>741st Full Committee Meeting of the Advisory Committee on Reactor Safeguards, December 3-4, 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26309A263</link>
-			<description>Federal Register Notice</description>
-			<author>NRC/ACRS, NRC/SECY</author>
-			<pubDate>2026-11-20 12:10:00</pubDate>
-		</item>
-		<item>
-			<title>741st ACRS Full Committee Meeting Agenda for December 3 through 4, 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26313A198</link>
-			<description>Meeting Agenda</description>
-			<author>NRC/ACRS</author>
-			<pubDate>2026-11-19 16:30:00</pubDate>
 		</item>
 	</channel>
 </rss>

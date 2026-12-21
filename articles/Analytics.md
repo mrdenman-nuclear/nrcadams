@@ -6,7 +6,7 @@ some reports. The results presented here should be interpreted with
 these limitations.
 
 This page is updated Monday through Friday, hourly between 9AM ET and 5
-PM ET. The last update was at 2026-12-18 20:55:10.050016 ET.
+PM ET. The last update was at 2026-12-21 16:58:41.326422 ET.
 
 ## Pulling Advanced Reactor Docket Files
 
@@ -356,8 +356,8 @@ smoothed_grouped_dockets |>
 
 This section is updated once a day and presents the Topical Reports,
 Technical Reports, Environmental Reports, and Safety Evaluations
-available on new reactor dockets. The last update was at 2026-12-19
-01:57:20.358206. The following dockets are searched:
+available on new reactor dockets. The last update was at 2026-12-21
+22:00:31.893525. The following dockets are searched:
 
 - MSRR Pre-Application
 - MSRR Part 50
