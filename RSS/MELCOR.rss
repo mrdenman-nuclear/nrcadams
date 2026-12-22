@@ -5,11 +5,18 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Tue, 22 Dec 2026 03:07:31 GMT</pubDate>
-		<lastBuildDate>Tue, 22 Dec 2026 03:07:31 GMT</lastBuildDate>
+		<pubDate>Tue, 22 Dec 2026 20:13:53 GMT</pubDate>
+		<lastBuildDate>Tue, 22 Dec 2026 20:13:53 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-</channel>
+		<item>
+			<title>ADDAM/MACCS Atmospheric Dispersion Model Benchmarking for Cold Weather Climates</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26351A135</link>
+			<description>Report, Miscellaneous, Report, Technical</description>
+			<author>Canadian Nuclear Laboratories, NRC/RES/DSA, Sandia National Labs (SNL)</author>
+			<pubDate>2026-12-22 12:16:00</pubDate>
+		</item>
+	</channel>
 </rss>
