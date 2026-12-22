@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Mon, 21 Dec 2026 22:00:55 GMT</pubDate>
-		<lastBuildDate>Mon, 21 Dec 2026 22:00:55 GMT</lastBuildDate>
+		<pubDate>Tue, 22 Dec 2026 03:07:21 GMT</pubDate>
+		<lastBuildDate>Tue, 22 Dec 2026 03:07:21 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -199,20 +199,6 @@
 			<description>Letter</description>
 			<author>NRC/OCFO</author>
 			<pubDate>2026-12-08 12:20:00</pubDate>
-		</item>
-		<item>
-			<title>Nuclear Regulatory Commission Inspection Report Of Ge Vernova Hitach Nuclear Energy (GVH) No. 99900003/2026-202</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26327A011</link>
-			<description>Inspection Report, Letter</description>
-			<author>NRC/CNRI/DDII/DRIS/VQAB</author>
-			<pubDate>2026-12-07 16:01:00</pubDate>
-		</item>
-		<item>
-			<title>Audit Summary For The Regulatory Audit Of GE Vernova Hitachi Licensing Topical Report, NEDC-34403P/NEDO-34403P, "BWRX-300 Expedited Construction Of Licensing Topical Report"</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26293A308</link>
-			<description>Audit Report, Memoranda</description>
-			<author>NRC/OAR/DDLP/DARL/ARLB3</author>
-			<pubDate>2026-12-07 12:31:00</pubDate>
 		</item>
 	</channel>
 </rss>
