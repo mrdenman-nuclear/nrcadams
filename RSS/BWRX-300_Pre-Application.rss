@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Tue, 22 Dec 2026 20:13:46 GMT</pubDate>
-		<lastBuildDate>Tue, 22 Dec 2026 20:13:46 GMT</lastBuildDate>
+		<pubDate>Wed, 23 Dec 2026 01:07:17 GMT</pubDate>
+		<lastBuildDate>Wed, 23 Dec 2026 01:07:17 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -15,6 +15,20 @@
 			<title>Enclosure 2: Comment Summary Table and Draft SE Markup - Non-Proprietary Information</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26306A215</link>
 			<description>Graphics incl Charts and Tables, Response to Request for Additional Information (RAI), Safety Evaluation Report, Draft</description>
+			<author>GE Vernova Hitachi Nuclear Energy Americas, LLC (GVHA)</author>
+			<pubDate>2026-12-22 19:07:00</pubDate>
+		</item>
+		<item>
+			<title>Enclosure 3: Affidavit for Withholding Proprietary Information</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26307A073</link>
+			<description>Legal-Affidavit</description>
+			<author>GE Vernova Hitachi Nuclear Energy Americas, LLC (GVHA)</author>
+			<pubDate>2026-12-22 19:07:00</pubDate>
+		</item>
+		<item>
+			<title>Draft Safety Evaluation for Licensing Topical Report NEDC-34416P, Revision 0, Ultra Plus Control Rod Assembly (EPID L-2026-TOP-0002)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26306A213</link>
+			<description>Letter</description>
 			<author>GE Vernova Hitachi Nuclear Energy Americas, LLC (GVHA)</author>
 			<pubDate>2026-12-22 19:07:00</pubDate>
 		</item>

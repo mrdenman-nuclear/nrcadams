@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Tue, 22 Dec 2026 20:13:51 GMT</pubDate>
-		<lastBuildDate>Tue, 22 Dec 2026 20:13:51 GMT</lastBuildDate>
+		<pubDate>Wed, 23 Dec 2026 01:07:26 GMT</pubDate>
+		<lastBuildDate>Wed, 23 Dec 2026 01:07:26 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -22,6 +22,13 @@
 			<title>Enclosure 1: Ginna UFSAR, Revision 33</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26295A372</link>
 			<description>Updated Final Safety Analysis Report (UFSAR)</description>
+			<author>Constellation Energy Generation, LLC</author>
+			<pubDate>2026-12-22 19:07:00</pubDate>
+		</item>
+		<item>
+			<title>R.E. Ginna Nuclear Power Plant - Updated Final Safety Analysis Report (UFSAR) Revision 31Fire Protection Program (FPP) Revision 20 10 CFR 54.37(b) Aging Management Review Technical Specification Bases Changes, Revision 112 Commitment Changes Summary.....</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML23305A057</link>
+			<description>Letter</description>
 			<author>Constellation Energy Generation, LLC</author>
 			<pubDate>2026-12-22 19:07:00</pubDate>
 		</item>
@@ -205,13 +212,6 @@
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A291</link>
 			<description>Letter, License-Application for Facility Operating License (Amend/Renewal) DKT 50</description>
 			<author>Florida Power and Light Co</author>
-			<pubDate>2026-12-21 12:02:00</pubDate>
-		</item>
-		<item>
-			<title>Proposed NRC Developed Operating Test - Dynamic Simulator Scenarios.</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML25140A937</link>
-			<description>License-Operator, Part 55 Examination Related Material</description>
-			<author>NRC/RGN-III/DORS/OB</author>
 			<pubDate>2026-12-21 12:02:00</pubDate>
 		</item>
 		<item>

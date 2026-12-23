@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Tue, 22 Dec 2026 20:13:51 GMT</pubDate>
-		<lastBuildDate>Tue, 22 Dec 2026 20:13:51 GMT</lastBuildDate>
+		<pubDate>Wed, 23 Dec 2026 01:07:26 GMT</pubDate>
+		<lastBuildDate>Wed, 23 Dec 2026 01:07:26 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -206,20 +206,6 @@
 			<description>Meeting Summary, Memoranda</description>
 			<author>NRC/CNRI/DDII/DOCP/RAB</author>
 			<pubDate>2026-12-09 16:19:00</pubDate>
-		</item>
-		<item>
-			<title>Sequoyah Nuclear Plant, Units 1 and 2, Notice of Intent to Pursue Subsequent License Renewal</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26334A294</link>
-			<description>Letter, Schedule and Calendars</description>
-			<author>Tennessee Valley Authority</author>
-			<pubDate>2026-12-08 12:20:00</pubDate>
-		</item>
-		<item>
-			<title>Sequoyah Nuclear Plant, Units 1 and 2, Notice of Intent to Pursue Subsequent License Renewal</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26334A294</link>
-			<description>Letter, Schedule and Calendars</description>
-			<author>Tennessee Valley Authority</author>
-			<pubDate>2026-12-08 12:20:00</pubDate>
 		</item>
 	</channel>
 </rss>
