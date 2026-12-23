@@ -1,7 +1,7 @@
 # Last Week in Dockets
 
 This page is updated Monday through Friday, hourly between 9AM ET and 5
-PM ET. The last update was at 2026-12-22 20:07:40.433395 ET.
+PM ET. The last update was at 2026-12-23 14:51:30.236134 ET.
 
 ``` r
 
@@ -15,7 +15,7 @@ last_week_in_dockets <- nrcadams::docket_codex |>
 #> Caused by warning:
 #> ! NAs introduced by coercion
 #> 
-#>  This search returned: 16 files.
+#>  This search returned: 17 files.
 #> Joining with `by = join_by(DocketNumber)`
 
 build_html_table <- function(docket_tbl, LWR) {
@@ -77,6 +77,8 @@ plt = last_week_in_dockets |>
     xlab("Document Count")
 
 plt |> ggplotly(tooltip = c("count", "Type"))
+#> Warning in .local(x, ...): No method asJSON S3 class: formula
+#> Warning in .local(x, ...): No method asJSON S3 class: formula
 ```
 
 ## Non-Light Water Reactor Docket Search
