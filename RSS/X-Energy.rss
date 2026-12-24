@@ -5,12 +5,40 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Wed, 23 Dec 2026 19:51:21 GMT</pubDate>
-		<lastBuildDate>Wed, 23 Dec 2026 19:51:21 GMT</lastBuildDate>
+		<pubDate>Thu, 24 Dec 2026 00:04:45 GMT</pubDate>
+		<lastBuildDate>Thu, 24 Dec 2026 00:04:45 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>Environmental Impact Statement for an Early Site Permit (ESP) at the Belews Creek Site: Draft Environmental Impact Statement (for Public Comment)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26348A083</link>
+			<description>Environmental Impact Statement</description>
+			<author>NRC/OAR/DDLP/DARP/ARERB</author>
+			<pubDate>2026-12-23 19:05:00</pubDate>
+		</item>
+		<item>
+			<title>Armed Forces Radiobiology Research Institute - Issuance of Amendment No. 28 to Facility Operating License No. R-84 to Amend Technical Specification 3.2.2, Table 3, "Minimum Reactor Safety System Interlocks" (EPID NO. L-2026-NFA-0006) (Safety Evaluation)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26342A104</link>
+			<description>Safety Evaluation</description>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-23 19:05:00</pubDate>
+		</item>
+		<item>
+			<title>Homestake Mining Company of California's Answer Opposing the State of New Mexico's Petition to Intervene and Request for Hearing</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26357A191</link>
+			<description>Legal-Pleading</description>
+			<author>Homestake Mining Co of California, Pillsbury, Winthrop, Shaw, Pittman, LLP</author>
+			<pubDate>2026-12-23 19:05:00</pubDate>
+		</item>
+		<item>
+			<title>Armed Forces Radiobiology Research Institute - Issuance of Amendment No. 28 to Facility Operating License No. R-84 to Amend Technical Specification 3.2.2, Table 3, "Minimum Reactor Safety System Interlocks" (EPID NO. L-2026-NFA-0006) (Letter/ Amendment)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26342A101</link>
+			<description>Letter, License-Operating (New/Renewal/Amendments) DKT 50, Technical Specifications</description>
+			<author>NRC/NRR/DDLP/DLP2/NPUFB</author>
+			<pubDate>2026-12-23 19:04:00</pubDate>
+		</item>
 		<item>
 			<title>Enclosure 2: Duke Energy Carolinas, LLC, Belews Creek, NC Site, Early Site Permit Application</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML25364A006</link>
@@ -192,34 +220,6 @@
 			<description>- No Document Type Applies</description>
 			<author>NRC/OCIO</author>
 			<pubDate>2026-12-22 12:16:00</pubDate>
-		</item>
-		<item>
-			<title>ADDAM/MACCS Atmospheric Dispersion Model Benchmarking for Cold Weather Climates</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26351A135</link>
-			<description>Report, Miscellaneous, Report, Technical</description>
-			<author>Canadian Nuclear Laboratories, NRC/RES/DSA, Sandia National Labs (SNL)</author>
-			<pubDate>2026-12-22 12:16:00</pubDate>
-		</item>
-		<item>
-			<title>Comment (13) of Timothy Lavallee on General Matter, Inc.; General Matter Paducah Enrichment Facility; Notice of Intent To Conduct Scoping Process and Prepare an Environmental Impact Statement</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26350B994</link>
-			<description>General FR Notice Comment Letter</description>
-			<author>- No Known Affiliation</author>
-			<pubDate>2026-12-22 12:16:00</pubDate>
-		</item>
-		<item>
-			<title>Maxwell's Answer in Opposition to Eden and NRC Staff's Joint Motion Regarding Mandatory Disclosures and Hearing Schedule</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26355A217</link>
-			<description>Legal-Pleading</description>
-			<author>- No Known Affiliation</author>
-			<pubDate>2026-12-21 20:40:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 13: Crystal River Unit 3 Nuclear Generating Plant - Guideline for Embedded and Buried Pipe Detector Calibration and Usage</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26350A016</link>
-			<description>License-Application for Facility Operating License (Amend/Renewal) DKT 50, Report, Technical</description>
-			<author>ADP CR3, LLC</author>
-			<pubDate>2026-12-21 19:05:00</pubDate>
 		</item>
 	</channel>
 </rss>

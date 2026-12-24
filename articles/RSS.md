@@ -2,7 +2,7 @@
 
 This page is updated Monday through Friday, hourly between 9AM ET and 5
 PM ET. It presents RSS files for the various dockets tracked by the
-`nrcadams` package. The last update was at 2026-12-23 14:51:12.242869
+`nrcadams` package. The last update was at 2026-12-23 19:04:37.043536
 ET.
 
 ## Using the RSS Feeds
@@ -36,7 +36,7 @@ last_week_in_dockets = nrcadams::docket_codex |>
 #> Caused by warning:
 #> ! NAs introduced by coercion
 #> 
-#>  This search returned: 39 files.
+#>  This search returned: 37 files.
 #> Joining with `by = join_by(DocketNumber)`
 
 
