@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Thu, 24 Dec 2026 23:57:33 GMT</pubDate>
-		<lastBuildDate>Thu, 24 Dec 2026 23:57:33 GMT</lastBuildDate>
+		<pubDate>Fri, 25 Dec 2026 19:35:48 GMT</pubDate>
+		<lastBuildDate>Fri, 25 Dec 2026 19:35:48 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -17,13 +17,6 @@
 			<description>Letter, License-Application for Facility Operating License (Amend/Renewal) DKT 50</description>
 			<author>Texas AandM Univ</author>
 			<pubDate>2026-12-11 12:06:00</pubDate>
-		</item>
-		<item>
-			<title>Withdrawal of proposed license condition h from the License Amendment Request, Accession No. ML25244A001, for Facility Operating License No. R-83; Texas A&M University TRIGA Reactor</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26336A164</link>
-			<description>Letter</description>
-			<author>Texas AandM Univ</author>
-			<pubDate>2026-12-10 12:23:00</pubDate>
 		</item>
 	</channel>
 </rss>
