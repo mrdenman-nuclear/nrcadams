@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Fri, 25 Dec 2026 23:45:13 GMT</pubDate>
-		<lastBuildDate>Fri, 25 Dec 2026 23:45:13 GMT</lastBuildDate>
+		<pubDate>Mon, 28 Dec 2026 23:42:02 GMT</pubDate>
+		<lastBuildDate>Mon, 28 Dec 2026 23:42:02 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -38,41 +38,6 @@
 			<description>Status Report</description>
 			<author>NRC/Chairman</author>
 			<pubDate>2026-12-15 12:12:00</pubDate>
-		</item>
-		<item>
-			<title>Open Allegations Received January 2022 - November 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A327</link>
-			<description>Graphics incl Charts and Tables</description>
-			<author>NRC/CNRI/DDII/DOCP/AEB</author>
-			<pubDate>2026-12-11 16:17:00</pubDate>
-		</item>
-		<item>
-			<title>Allegations Substantiated January 2022 - November 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A312</link>
-			<description>Graphics incl Charts and Tables</description>
-			<author>NRC/CNRI/DDII/DOCP/AEB</author>
-			<pubDate>2026-12-11 16:17:00</pubDate>
-		</item>
-		<item>
-			<title>Discrimination Allegations Received January 2022 - November 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A321</link>
-			<description>Graphics incl Charts and Tables</description>
-			<author>NRC/CNRI/DDII/DOCP/AEB</author>
-			<pubDate>2026-12-11 16:17:00</pubDate>
-		</item>
-		<item>
-			<title>Allegations Received from All Sources January 2022 - November 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A329</link>
-			<description>Graphics incl Charts and Tables</description>
-			<author>NRC/CNRI/DDII/DOCP/AEB</author>
-			<pubDate>2026-12-11 16:17:00</pubDate>
-		</item>
-		<item>
-			<title>Allegations Received from Onsite Sources January 2022-November 2026</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A255</link>
-			<description>Graphics incl Charts and Tables</description>
-			<author>NRC/CNRI/DDII/DOCP/AEB</author>
-			<pubDate>2026-12-11 16:17:00</pubDate>
 		</item>
 	</channel>
 </rss>
