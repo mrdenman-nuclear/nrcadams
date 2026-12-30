@@ -5,8 +5,8 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Mon, 28 Dec 2026 23:41:55 GMT</pubDate>
-		<lastBuildDate>Mon, 28 Dec 2026 23:41:55 GMT</lastBuildDate>
+		<pubDate>Wed, 30 Dec 2026 02:27:42 GMT</pubDate>
+		<lastBuildDate>Wed, 30 Dec 2026 02:27:42 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
@@ -52,41 +52,6 @@
 			<description>Legal-Affidavit</description>
 			<author>X-Energy, LLC</author>
 			<pubDate>2026-12-17 12:07:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 1: Affidavit Supporting Request for Withholding from Public Disclosure (10 CFR 2.390)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26343A321</link>
-			<description>Legal-Affidavit</description>
-			<author>X-Energy, LLC</author>
-			<pubDate>2026-12-15 18:24:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 2: A Universal Design Methodology for Essential Load Path SSCs, Revision 1 (Public)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26343A322</link>
-			<description>Report, Technical</description>
-			<author>X-Energy, LLC</author>
-			<pubDate>2026-12-15 18:24:00</pubDate>
-		</item>
-		<item>
-			<title>X Energy, LLC, Submittal of White Paper: A Universal Design Methodology for Essential Load Path SSCs, Revision 1</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26343A320</link>
-			<description>Letter</description>
-			<author>X-Energy, LLC</author>
-			<pubDate>2026-12-15 18:24:00</pubDate>
-		</item>
-		<item>
-			<title>Xe-100 Licensing White Paper Approach to Developing the Xe-100 Fire Protection Program</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A296</link>
-			<description>Technical Paper</description>
-			<author>X-Energy, LLC</author>
-			<pubDate>2026-12-14 19:12:00</pubDate>
-		</item>
-		<item>
-			<title>Submittal of X-Energy Xe-100 Licensing White Paper Approach to Developing the Xe-100 Fire Protection Program, Revision 1</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26345A295</link>
-			<description>Letter</description>
-			<author>X-Energy, LLC</author>
-			<pubDate>2026-12-14 19:12:00</pubDate>
 		</item>
 	</channel>
 </rss>

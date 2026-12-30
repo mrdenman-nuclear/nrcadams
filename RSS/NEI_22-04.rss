@@ -5,12 +5,19 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Mon, 28 Dec 2026 23:42:06 GMT</pubDate>
-		<lastBuildDate>Mon, 28 Dec 2026 23:42:06 GMT</lastBuildDate>
+		<pubDate>Wed, 30 Dec 2026 02:27:52 GMT</pubDate>
+		<lastBuildDate>Wed, 30 Dec 2026 02:27:52 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>NRC Pre-Application Public Meeting - AMEPERA: A Compact, Subcritical Microreactor with a 3D-Printed Core (Open Meeting)</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26351A402</link>
+			<description>Slides and Viewgraphs</description>
+			<author>AMPERA, Inc</author>
+			<pubDate>2026-12-29 12:09:00</pubDate>
+		</item>
 		<item>
 			<title>Vogtle Electric Generating Plant, Units 3 and 4 - Issuance of Amendment Nos. 221 and 218 to Adopt 10 CFR 50.69, "Risk-Informed Categorization and Treatment of Structures, Systems and Components for Nuclear Power Reactors" (EPID L-2026-LLA-0032)</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26295A076</link>
@@ -213,13 +220,6 @@
 			<description>Emergency Preparedness-Emergency Plan, Letter, License-Application for Facility Operating License (Amend/Renewal) DKT 50</description>
 			<author>DTE Electric Company</author>
 			<pubDate>2026-12-18 20:33:00</pubDate>
-		</item>
-		<item>
-			<title>IMC 2600 Fuel Cycle Facility Operational Safety and Safeguards Inspection Program</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26271A043</link>
-			<description>Inspection Manual</description>
-			<author>NRC/NMSS/DDCNMI/DFMP/PSB</author>
-			<pubDate>2026-12-18 15:05:00</pubDate>
 		</item>
 	</channel>
 </rss>

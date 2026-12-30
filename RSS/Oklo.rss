@@ -5,12 +5,26 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Mon, 28 Dec 2026 23:42:02 GMT</pubDate>
-		<lastBuildDate>Mon, 28 Dec 2026 23:42:02 GMT</lastBuildDate>
+		<pubDate>Wed, 30 Dec 2026 02:27:49 GMT</pubDate>
+		<lastBuildDate>Wed, 30 Dec 2026 02:27:49 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
+		<item>
+			<title>FOIA-2027-000073 FOIA Request</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26352A125</link>
+			<description>FOIA/Privacy Act Request</description>
+			<author>- No Known Affiliation</author>
+			<pubDate>2026-12-29 12:09:00</pubDate>
+		</item>
+		<item>
+			<title>Response to FOIA-2027-000073</title>
+			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26352A128</link>
+			<description>FOIA/Privacy Act Response to Requestor</description>
+			<author>NRC/OCIO/DATAD/IRMB</author>
+			<pubDate>2026-12-29 12:09:00</pubDate>
+		</item>
 		<item>
 			<title>Comments on Direct Final Rule and Proposed Rule - Advisory Committee on Reactor Safeguards Functions</title>
 			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26356A162</link>
@@ -31,27 +45,6 @@
 			<description>Meeting Agenda, Meeting Briefing Package/Handouts, Slides and Viewgraphs</description>
 			<author>newcleo Americas, LLC</author>
 			<pubDate>2026-12-18 12:39:00</pubDate>
-		</item>
-		<item>
-			<title>Letter to The Honorable Shelly Capito on Status Report on the Licensing Activities and Regulatory Duties of the NRC FY 2026 Quarter 4 - Enclosure</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26316A096</link>
-			<description>Status Report</description>
-			<author>NRC/Chairman</author>
-			<pubDate>2026-12-15 12:12:00</pubDate>
-		</item>
-		<item>
-			<title>December 2026 Advisory Committee on Reactor Safeguards (ACRS) Full Committee Meeting - Topical Report and Official Agency Notices</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26344A354</link>
-			<description>Memoranda</description>
-			<author>NRC/ACRS</author>
-			<pubDate>2026-12-14 18:54:00</pubDate>
-		</item>
-		<item>
-			<title>Email Transmittal -  NRC's draft observations on Oklo's reprocessing facility draft chapters 3 and 6</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26341A305</link>
-			<description>E-Mail</description>
-			<author>NRC/NMSS/DDFSTE/DFC/FLB1</author>
-			<pubDate>2026-12-14 12:10:00</pubDate>
 		</item>
 	</channel>
 </rss>
