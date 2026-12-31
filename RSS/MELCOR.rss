@@ -5,25 +5,11 @@
 		<link>https://mrdenman-nuclear.github.io/nrcadams/</link>
 		<description>NRC ADAMS Docket Update</description>
 		<language>en-us</language>
-		<pubDate>Wed, 30 Dec 2026 20:38:35 GMT</pubDate>
-		<lastBuildDate>Wed, 30 Dec 2026 20:38:35 GMT</lastBuildDate>
+		<pubDate>Thu, 31 Dec 2026 01:38:43 GMT</pubDate>
+		<lastBuildDate>Thu, 31 Dec 2026 01:38:43 GMT</lastBuildDate>
 		<docs>https://mrdenman-nuclear.github.io/nrcadams/</docs>
 		<generator>Function write_rss() in R package nrcadams</generator>
 		<managingEditor>mrdenman@gmail.com</managingEditor>
 		<webMaster>mrdenman@gmail.com</webMaster>
-		<item>
-			<title>Environmental Impact Statement for an Early Site Permit (ESP) at the Belews Creek Site: Draft Environmental Impact Statement (for Public Comment)</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML26348A083</link>
-			<description>Environmental Impact Statement</description>
-			<author>NRC/OAR/DDLP/DARP/ARERB</author>
-			<pubDate>2026-12-23 19:05:00</pubDate>
-		</item>
-		<item>
-			<title>Enclosure 2: Duke Energy Carolinas, LLC, Belews Creek, NC Site, Early Site Permit Application</title>
-			<link>https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML25364A006</link>
-			<description>License-Application for Early Site Permit (ESP)</description>
-			<author>Duke Energy, Duke Energy Carolinas, LLC</author>
-			<pubDate>2026-12-23 13:23:00</pubDate>
-		</item>
-	</channel>
+</channel>
 </rss>
